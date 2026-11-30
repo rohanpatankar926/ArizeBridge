@@ -1,4 +1,4 @@
-# arize_kit
+# LLMWatch
 
 Use-case-agnostic **PII-safe tracing and evaluation** for any LLM application:
 chat, RAG, classification, extraction, ranking, agents, or a pipeline you have not named yet.
